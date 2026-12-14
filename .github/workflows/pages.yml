@@ -24,6 +24,7 @@ jobs:
         env:
           OWNER: ${{ github.repository_owner }}
           GH_TOKEN: ${{ github.token }}
+      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
