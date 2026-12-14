@@ -1,5 +1,5 @@
 [
-  {"repo":"Orbita-Arcade","name":"Orbita Arcade","description":"Gry arcade i logiczne na iPhone’a i iPada.","icon":"orbita.png","variants":[
+  {"repo":"Orbita-Arcade","name":"Orbita Arcade","description":"Gry arcade i logiczne na iPhone’a i iPada. Szachy, warcaby i kółko i krzyżyk z pokojami online przez InkDeck.","icon":"orbita.png","variants":[
     {"variant":"modern","asset":"*-Modern-ARM64-unsigned.ipa","bundle":"pl.orbita.arcade","minimum":"15.0"},
     {"variant":"legacy","asset":"*-Legacy-ARMv7.ipa","bundle":"pl.orbita.arcade","minimum":"9.0","maximum":"10.3.4"}
   ]},
