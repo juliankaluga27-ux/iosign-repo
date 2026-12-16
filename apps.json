@@ -1,10 +1,5 @@
 [
-  {"repo":"Orbita-Arcade","name":"Orbita Arcade","description":"Gry arcade i logiczne na iPhone’a i iPada. Szachy, warcaby i kółko i krzyżyk z pokojami online przez InkDeck.","icon":"orbita.png","variants":[
-    {"variant":"modern","asset":"*-Modern-ARM64-unsigned.ipa","bundle":"pl.orbita.arcade","minimum":"15.0"},
-    {"variant":"legacy","asset":"*-Legacy-ARMv7.ipa","bundle":"pl.orbita.arcade","minimum":"9.0","maximum":"10.3.4"}
-  ]},
-  {"repo":"Skok","name":"Skok","description":"Nauka języków i import kursów z CSV.","icon":"skok.png","variants":[
-    {"variant":"modern","asset":"*-Modern-ARM64-unsigned.ipa","bundle":"pl.skok.nauka.modern","minimum":"15.0"},
-    {"variant":"legacy","asset":"*-Legacy-ARMv7-unsigned.ipa","bundle":"pl.skok.nauka.legacy","minimum":"9.0","maximum":"10.3.4"}
-  ]}
+  {"repo": "Orbita-Arcade", "name": "Orbita Arcade", "description": "Gry arcade i logiczne na iPhone’a i iPada. Szachy, warcaby i kółko i krzyżyk z pokojami online przez InkDeck.", "icon": "orbita.png", "variants": [{"variant": "modern", "asset": "*-Modern-ARM64-unsigned.ipa", "bundle": "pl.orbita.arcade", "minimum": "15.0"}, {"variant": "legacy", "asset": "*-Legacy-ARMv7.ipa", "bundle": "pl.orbita.arcade", "minimum": "9.0", "maximum": "10.3.4"}]},
+  {"repo": "Skok", "name": "Skok", "description": "Nauka języków i import kursów z CSV.", "icon": "skok.png", "variants": [{"variant": "modern", "asset": "*-Modern-ARM64-unsigned.ipa", "bundle": "pl.skok.nauka.modern", "minimum": "15.0"}, {"variant": "legacy", "asset": "*-Legacy-ARMv7-unsigned.ipa", "bundle": "pl.skok.nauka.legacy", "minimum": "9.0", "maximum": "10.3.4"}]},
+  {"repo": "Straznik", "name": "Strażnik Panel", "description": "Panel admina i opiekuna kontroli rodzicielskiej Strażnik: szybkie zmiany poziomów i czasu, prośby od opiekunów i dzieci, kody jednorazowe, raport tygodnia. Inny adres serwera: przytrzymaj ekran trzema palcami.", "icon": "straznik.png", "variants": [{"variant": "modern", "asset": "StraznikPanel-*.ipa", "bundle": "pl.juliankaluga.straznikpanel", "minimum": "14.0"}]}
 ]

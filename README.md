@@ -4,6 +4,10 @@ Katalog pobiera pliki i metadane z GitHub Releases projektów wpisanych w `apps.
 
 Pliki `modern.json` i `legacy.json` używają udokumentowanego [formatu AltStore Classic](https://faq.altstore.io/developers/make-a-source). Zgodność z klientem nazywanym iOSign oczekuje na wskazanie działającego źródła lub dokumentacji konkretnego klienta. [Publiczny projekt EmilyCSh/IOSign](https://github.com/EmilyCSh/IOSign) publikuje mechanizm podpisywania pojedynczego IPA, bez importera źródeł katalogu.
 
+## Strażnik Panel
+
+Panel admina i opiekuna Strażnika (iOS 14+) jest w źródle `https://juliankaluga27-ux.github.io/iosign-repo/modern.json`. Plik IPA pochodzi z wydań repozytorium [Straznik](https://github.com/juliankaluga27-ux/Straznik/releases) i jest niepodpisany, więc podpisuje go aplikacja, przez którą instalujesz.
+
 ## TrollApps
 
 [TrollApps 2.0 i nowsze](https://github.com/TheResonanceTeam/TrollApps/releases) obsługują źródła AltStore. Na urządzeniu z działającym TrollStore dodaj w TrollApps adres `https://juliankaluga27-ux.github.io/iosign-repo/modern.json`. Orbita Modern wymaga iOS lub iPadOS 15 lub nowszego, a urządzenie nadal musi mieć wersję systemu obsługiwaną przez TrollStore.
