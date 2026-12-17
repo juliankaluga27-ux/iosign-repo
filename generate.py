@@ -25,7 +25,11 @@ def build(config,out,owner,fixture=None):
     if not re.fullmatch(r'[A-Za-z0-9-]+',owner):
         raise ValueError('Invalid account')
     base=f'https://{owner}.github.io/iosign-repo/'
-    sources={variant:{'name':f'Projekty – {variant}','identifier':f'io.github.{owner}.ipa.{variant}','sourceURL':base+variant+'.json','apps':[],'news':[]} for variant in ('modern','legacy')}
+    # Pola zrodla i aplikacji jak w oficjalnym repo.json KSign: KSign, ESign i Feather odrzucaja zrodla bez nich
+    sources={variant:{'name':f'Projekty – {variant}','identifier':f'io.github.{owner}.ipa.{variant}',
+                      'subtitle':'Aplikacje '+owner,'description':'Aplikacje z GitHub Releases, wersja '+variant+'.',
+                      'iconURL':base+'assets/'+config[0]['icon'],'website':base,'tintColor':'1454a7',
+                      'sourceURL':base+variant+'.json','apps':[],'news':[]} for variant in ('modern','legacy')}
     rows=[]
     for app in config:
         repo=app['repo']
@@ -56,9 +60,17 @@ def build(config,out,owner,fixture=None):
             versions=list(unique.values())
             v=variant['variant']
             if versions:
+                newest=versions[0]
                 listing={'name':app['name'],'bundleIdentifier':variant['bundle'],
-                         'developerName':owner,'localizedDescription':app['description'],
-                         'iconURL':base+'assets/'+app['icon'],'versions':versions}
+                         'developerName':owner,'subtitle':app.get('subtitle',app['name']),
+                         'localizedDescription':app['description'],
+                         'iconURL':base+'assets/'+app['icon'],'tintColor':'1454a7',
+                         'category':app.get('category','other'),'versions':versions,
+                         'appPermissions':{},
+                         # plaskie pola najnowszej wersji dla ESign, KSign i starszych klientow
+                         'version':newest['version'],'versionDate':newest['date'],
+                         'versionDescription':newest['localizedDescription'],
+                         'downloadURL':newest['downloadURL'],'size':newest['size']}
                 sources[v]['apps'].append(listing)
             escape=html.escape
             minimum=variant['minimum']
