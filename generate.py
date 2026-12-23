@@ -21,6 +21,14 @@ def releases(owner,repo,fixture=None):
     with urllib.request.urlopen(req,timeout=35) as result:
         return json.load(result)
 
+def number(version):
+    return tuple(map(int,(version.split('.')+['0','0'])[:3]))
+
+def minimum_for(variant,version):
+    # minimum_before: starsze wydania z wyzszym wymaganym systemem niz obecne
+    older=variant.get('minimum_before')
+    return older['minimum'] if older and number(version)<number(older['version']) else variant['minimum']
+
 def build(config,out,owner,fixture=None):
     if not re.fullmatch(r'[A-Za-z0-9-]+',owner):
         raise ValueError('Invalid account')
@@ -49,11 +57,11 @@ def build(config,out,owner,fixture=None):
                     continue
                 row={'version':match.group(1),'date':release['published_at'],'size':ipa['size'],
                      'downloadURL':ipa['browser_download_url'],'localizedDescription':release.get('body') or release.get('name') or tag,
-                     'minOSVersion':variant['minimum']}
+                     'minOSVersion':minimum_for(variant,match.group(1))}
                 if 'maximum' in variant:
                     row['maxOSVersion']=variant['maximum']
                 versions.append(row)
-            versions.sort(key=lambda version:(tuple(map(int,version['version'].split('.'))),version['date']),reverse=True)
+            versions.sort(key=lambda version:(number(version['version']),version['date']),reverse=True)
             unique={}
             for version in versions:
                 unique.setdefault(version['version'],version)
