@@ -1,0 +1,567 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		3425672323A8E6B7462F5B8E = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C8CCB92E313F83768ACDB1BD";
+		};
+		D1781C3FB2BC5EBB588D7A6E = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "8CEB8604D6DA37E6E9DD20FF";
+		};
+		C3D790CE130F071B06BDB08E = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "2FB7AE34C42E08EBD8AE1EFB";
+		};
+		F23309CF355C97587C0CEF0C = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5C701844A8AF14794484C8DD";
+		};
+		6B55D4923E3F02F201F5FEA8 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "99EEC09BDBE1F5B40537F65D";
+		};
+		C2AEBFE3DE7CA9B469E52C29 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "023F874ADECDA88FED445D97";
+		};
+		31955354D35B8E0019B52A8E = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5EF5ACEB10F840354C3166A7";
+		};
+		37201E5200527FDE6EDAB8B3 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "4C2CBB5C6E78702C7377DBFC";
+		};
+		4C177691ECD1C5058933B097 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C7E37ABFDFC430D7D2F100B6";
+		};
+		20F1E364E7E2AD4260275890 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "544B77C1FAAE26CCA16B936A";
+			"settings" = {
+				"ATTRIBUTES" = (
+					"RemoveHeadersOnCopy",
+				);
+			};
+		};
+		F7700EF0C716D5E1E194BF64 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C8CCB92E313F83768ACDB1BD";
+		};
+		9E3D1024AFC7BBCA609BBBC7 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "8CEB8604D6DA37E6E9DD20FF";
+		};
+		CF0BC02BFDD8969AD1B8DE53 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "2FB7AE34C42E08EBD8AE1EFB";
+		};
+		F97A95B799DE4C1E05A2C848 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5C701844A8AF14794484C8DD";
+		};
+		FCF4CD6740068D9A6DA9C5F9 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "99EEC09BDBE1F5B40537F65D";
+		};
+		7BF59A00C65D1A5135EA527A = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "023F874ADECDA88FED445D97";
+		};
+		FD4AD6FB530960503346F0CD = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "0E8B3EF597235E0D1532479C";
+		};
+		A383B159B52D73C3D56C21AB = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "988707529E922AC9742A1D0C";
+		};
+		250DD552A0B14FA8F31BB990 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "825307E254D97B49DC0CEE18";
+		};
+		9659B4DA26E3D17F03483C78 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "1B50105B14C2CEE7264CF922";
+		};
+		D815AFEA0AEBD6B9712A0890 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "CE15268C5FA52678926B80D4";
+		};
+		701B3465C5AA523A55886DA3 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "03478FDA1518795AB234A12B";
+		};
+		431387EB7262E1CFC79B125E = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "46F86FAA6BBF9AC94A7E4595";
+			"proxyType" = 1;
+			"remoteGlobalIDString" = "AA52A12AA42D551CDE07C3FC";
+			"remoteInfo" = "FlipWatch Watch App";
+		};
+		269605D45C104F12CBCDC8FB = {
+			"isa" = "PBXCopyFilesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"dstPath" = "$(CONTENTS_FOLDER_PATH)/Watch";
+			"dstSubfolderSpec" = 16;
+			"files" = (
+				"20F1E364E7E2AD4260275890",
+			);
+			"name" = "Embed Watch Content";
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		C8CCB92E313F83768ACDB1BD = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Demo.swift";
+			"sourceTree" = "<group>";
+		};
+		8CEB8604D6DA37E6E9DD20FF = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FilesView.swift";
+			"sourceTree" = "<group>";
+		};
+		2FB7AE34C42E08EBD8AE1EFB = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Model.swift";
+			"sourceTree" = "<group>";
+		};
+		5C701844A8AF14794484C8DD = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Platform.swift";
+			"sourceTree" = "<group>";
+		};
+		99EEC09BDBE1F5B40537F65D = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Protobuf.swift";
+			"sourceTree" = "<group>";
+		};
+		023F874ADECDA88FED445D97 = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "RemoteView.swift";
+			"sourceTree" = "<group>";
+		};
+		0E8B3EF597235E0D1532479C = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FlipWatchApp.swift";
+			"sourceTree" = "<group>";
+		};
+		988707529E922AC9742A1D0C = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FlipperEngine.swift";
+			"sourceTree" = "<group>";
+		};
+		825307E254D97B49DC0CEE18 = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "FlipperRPC.swift";
+			"sourceTree" = "<group>";
+		};
+		1B50105B14C2CEE7264CF922 = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "LocalLink.swift";
+			"sourceTree" = "<group>";
+		};
+		CE15268C5FA52678926B80D4 = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "WatchRelay.swift";
+			"sourceTree" = "<group>";
+		};
+		03478FDA1518795AB234A12B = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder.assetcatalog";
+			"path" = "Assets.xcassets";
+			"sourceTree" = "<group>";
+		};
+		5EF5ACEB10F840354C3166A7 = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "PhoneLink.swift";
+			"sourceTree" = "<group>";
+		};
+		4C2CBB5C6E78702C7377DBFC = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "WatchApp.swift";
+			"sourceTree" = "<group>";
+		};
+		C7E37ABFDFC430D7D2F100B6 = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "folder.assetcatalog";
+			"path" = "Assets.xcassets";
+			"sourceTree" = "<group>";
+		};
+		84AD609B6EC9350AE42C11AD = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "iPhone-Info.plist";
+			"sourceTree" = "<group>";
+		};
+		E4165E5B60A8E47531EAF6D5 = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "Watch-Info.plist";
+			"sourceTree" = "<group>";
+		};
+		46C8220F7A3ABC6441B7B441 = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = 0;
+			"path" = "FlipWatch.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		544B77C1FAAE26CCA16B936A = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = 0;
+			"path" = "FlipWatch Watch App.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		43C29D7109A7B255E064693C = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		ED79BD6ED71F0CC546259500 = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		A01B5CB932856B6168E43F89 = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"C8CCB92E313F83768ACDB1BD",
+				"8CEB8604D6DA37E6E9DD20FF",
+				"2FB7AE34C42E08EBD8AE1EFB",
+				"5C701844A8AF14794484C8DD",
+				"99EEC09BDBE1F5B40537F65D",
+				"023F874ADECDA88FED445D97",
+			);
+			"path" = "Shared";
+			"sourceTree" = "<group>";
+		};
+		186B79080741F912D47AB95A = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"0E8B3EF597235E0D1532479C",
+				"988707529E922AC9742A1D0C",
+				"825307E254D97B49DC0CEE18",
+				"1B50105B14C2CEE7264CF922",
+				"CE15268C5FA52678926B80D4",
+				"03478FDA1518795AB234A12B",
+			);
+			"path" = "iPhone";
+			"sourceTree" = "<group>";
+		};
+		FCF645A94BE373871B7D9B75 = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"5EF5ACEB10F840354C3166A7",
+				"4C2CBB5C6E78702C7377DBFC",
+				"C7E37ABFDFC430D7D2F100B6",
+			);
+			"path" = "Watch";
+			"sourceTree" = "<group>";
+		};
+		86024CAD1E83101D97359D73 = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"46C8220F7A3ABC6441B7B441",
+				"544B77C1FAAE26CCA16B936A",
+			);
+			"name" = "Products";
+			"sourceTree" = "<group>";
+		};
+		FAD58DE7366495DB4650CFEF = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"A01B5CB932856B6168E43F89",
+				"186B79080741F912D47AB95A",
+				"FCF645A94BE373871B7D9B75",
+				"84AD609B6EC9350AE42C11AD",
+				"E4165E5B60A8E47531EAF6D5",
+				"86024CAD1E83101D97359D73",
+			);
+			"sourceTree" = "<group>";
+		};
+		AA52A12AA42D551CDE07C3FC = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "DE2044A49C80063ED3C17DD3";
+			"buildPhases" = (
+				"065FA7887B6D3E4AD46761FB",
+				"43C29D7109A7B255E064693C",
+				"11E34E8630B5C3BBA9883698",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+			);
+			"name" = "FlipWatch Watch App";
+			"productName" = "FlipWatch Watch App";
+			"productReference" = "544B77C1FAAE26CCA16B936A";
+			"productType" = "com.apple.product-type.application";
+		};
+		DA461D961D679316009F53BE = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "F63619B414B1BA30BB200D5B";
+			"buildPhases" = (
+				"B647A48FEB666393A88D5919",
+				"ED79BD6ED71F0CC546259500",
+				"D9D55D0D7273019872BCFE6F",
+				"269605D45C104F12CBCDC8FB",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+				"2254342BECCEAFBD04538E0A",
+			);
+			"name" = "FlipWatch";
+			"productName" = "FlipWatch";
+			"productReference" = "46C8220F7A3ABC6441B7B441";
+			"productType" = "com.apple.product-type.application";
+		};
+		46F86FAA6BBF9AC94A7E4595 = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"BuildIndependentTargetsInParallel" = 1;
+				"LastUpgradeCheck" = "1600";
+			};
+			"buildConfigurationList" = "B70BFAED9452B281FBE6DE10";
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "pl";
+			"hasScannedForEncodings" = 0;
+			"knownRegions" = (
+				"pl",
+				"Base",
+			);
+			"mainGroup" = "FAD58DE7366495DB4650CFEF";
+			"productRefGroup" = "86024CAD1E83101D97359D73";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = (
+				"DA461D961D679316009F53BE",
+				"AA52A12AA42D551CDE07C3FC",
+			);
+		};
+		11E34E8630B5C3BBA9883698 = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"4C177691ECD1C5058933B097",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		D9D55D0D7273019872BCFE6F = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"701B3465C5AA523A55886DA3",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		065FA7887B6D3E4AD46761FB = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"3425672323A8E6B7462F5B8E",
+				"D1781C3FB2BC5EBB588D7A6E",
+				"C3D790CE130F071B06BDB08E",
+				"F23309CF355C97587C0CEF0C",
+				"6B55D4923E3F02F201F5FEA8",
+				"C2AEBFE3DE7CA9B469E52C29",
+				"31955354D35B8E0019B52A8E",
+				"37201E5200527FDE6EDAB8B3",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		B647A48FEB666393A88D5919 = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = (
+				"F7700EF0C716D5E1E194BF64",
+				"9E3D1024AFC7BBCA609BBBC7",
+				"CF0BC02BFDD8969AD1B8DE53",
+				"F97A95B799DE4C1E05A2C848",
+				"FCF4CD6740068D9A6DA9C5F9",
+				"7BF59A00C65D1A5135EA527A",
+				"FD4AD6FB530960503346F0CD",
+				"A383B159B52D73C3D56C21AB",
+				"250DD552A0B14FA8F31BB990",
+				"9659B4DA26E3D17F03483C78",
+				"D815AFEA0AEBD6B9712A0890",
+			);
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		2254342BECCEAFBD04538E0A = {
+			"isa" = "PBXTargetDependency";
+			"target" = "AA52A12AA42D551CDE07C3FC";
+			"targetProxy" = "431387EB7262E1CFC79B125E";
+		};
+		FA9139DD8B03E3F922556BF8 = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"APP_ID" = "com.juliankaluga.flipwatch";
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"MARKETING_VERSION" = "1.0";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"SWIFT_VERSION" = "5.0";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+				"WATCHOS_DEPLOYMENT_TARGET" = "9.0";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "FlipWatch";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"ONLY_ACTIVE_ARCH" = "YES";
+				"ENABLE_TESTABILITY" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+			};
+			"name" = "Debug";
+		};
+		FFE2104CCFAB79205AC64460 = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"APP_ID" = "com.juliankaluga.flipwatch";
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"MARKETING_VERSION" = "1.0";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"SWIFT_VERSION" = "5.0";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+				"WATCHOS_DEPLOYMENT_TARGET" = "9.0";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "FlipWatch";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"VALIDATE_PRODUCT" = "YES";
+			};
+			"name" = "Release";
+		};
+		1A42EA9ECB01B94A8EF0F633 = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SDKROOT" = "watchos";
+				"TARGETED_DEVICE_FAMILY" = "4";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(APP_ID).watchkitapp";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"INFOPLIST_FILE" = "Watch-Info.plist";
+				"SKIP_INSTALL" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			"name" = "Debug";
+		};
+		EBFEDACDBB787D24BD3A3C84 = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SDKROOT" = "watchos";
+				"TARGETED_DEVICE_FAMILY" = "4";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(APP_ID).watchkitapp";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"INFOPLIST_FILE" = "Watch-Info.plist";
+				"SKIP_INSTALL" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			"name" = "Release";
+		};
+		0759275592D5A543BE19C123 = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SDKROOT" = "iphoneos";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(APP_ID)";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"INFOPLIST_FILE" = "iPhone-Info.plist";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone" = "UIInterfaceOrientationPortrait";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			"name" = "Debug";
+		};
+		40BC232149696883D829CDC8 = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SDKROOT" = "iphoneos";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "$(APP_ID)";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"INFOPLIST_FILE" = "iPhone-Info.plist";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone" = "UIInterfaceOrientationPortrait";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			"name" = "Release";
+		};
+		B70BFAED9452B281FBE6DE10 = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"FA9139DD8B03E3F922556BF8",
+				"FFE2104CCFAB79205AC64460",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		DE2044A49C80063ED3C17DD3 = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"1A42EA9ECB01B94A8EF0F633",
+				"EBFEDACDBB787D24BD3A3C84",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		F63619B414B1BA30BB200D5B = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"0759275592D5A543BE19C123",
+				"40BC232149696883D829CDC8",
+			);
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}
