@@ -125,6 +125,24 @@ struct TVInfo: Codable, Equatable {
     }
 }
 
+/// Równe klawisze pilota. Na zegarku wypełniają wolne miejsce pod zegarem.
+struct TVKeyStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(.title3.weight(.semibold))
+            .foregroundStyle(.tint)
+            #if os(watchOS)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            #else
+            .frame(maxWidth: .infinity)
+            .frame(height: 48)
+            #endif
+            .background(Color.primary.opacity(configuration.isPressed ? 0.3 : 0.12),
+                        in: RoundedRectangle(cornerRadius: 10))
+            .contentShape(Rectangle())
+    }
+}
+
 /// Jeden przycisk pilota. Wyszarzony, gdy Flipper nie zna jego kodu.
 struct TVButton: View {
     let key: TVKey
@@ -133,9 +151,11 @@ struct TVButton: View {
 
     var body: some View {
         Button { press(key.rawValue) } label: {
-            Image(systemName: key.symbol).frame(maxWidth: .infinity)
+            Image(systemName: key.symbol)
         }
+        .buttonStyle(TVKeyStyle())
         .disabled(!info.has(key.rawValue))
+        .opacity(info.has(key.rawValue) ? 1 : 0.35)
         .accessibilityLabel(key.title)
     }
 }
@@ -183,9 +203,11 @@ struct TVDigits: View {
                 HStack(spacing: 4) {
                     ForEach(row, id: \.self) { digit in
                         Button { press(digit) } label: {
-                            Text(digit).frame(maxWidth: .infinity)
+                            Text(digit)
                         }
+                        .buttonStyle(TVKeyStyle())
                         .disabled(!info.has(digit))
+                        .opacity(info.has(digit) ? 1 : 0.35)
                     }
                 }
             }

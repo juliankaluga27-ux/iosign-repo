@@ -51,7 +51,7 @@ jobs:
               -derivedDataPath "$RUNNER_TEMP/dds" CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error|BUILD"
             xcrun simctl bootstatus "$ID" -b > /dev/null
             xcrun simctl install "$ID" "$RUNNER_TEMP/dds/Build/Products/$5/$1.app"
-            for page in start tv tv1 tv2 tv3 pilot ir; do
+            for page in tv tv1 tv2; do
               xcrun simctl launch --terminate-running-process "$ID" "$4" -demo $page; sleep 8
               xcrun simctl io "$ID" screenshot "$RUNNER_TEMP/shots/$2-$page.png"
             done

@@ -53,13 +53,12 @@ struct TVView: View {
                     TVButton(key: .channelUp, info: info, press: press)
                 }
             }
-            .buttonStyle(.bordered)
         }
         Section {
-            TVNavigation(info: info, press: press).buttonStyle(.bordered)
+            TVNavigation(info: info, press: press)
         }
         Section {
-            TVDigits(info: info, press: press).buttonStyle(.bordered)
+            TVDigits(info: info, press: press)
         }
         Section {
             ForEach(TVKey.extra.filter { info.has($0.rawValue) && $0 != .source }) { key in
