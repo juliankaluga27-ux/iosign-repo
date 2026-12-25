@@ -6,6 +6,7 @@ struct TVView: View {
     @EnvironmentObject private var link: FlipperLink
     @State private var info: TVInfo?
     @State private var failed = false
+    @State private var page = TVView.firstPage
     @State private var crown = 0.0
     @State private var lastStep = 0
     @State private var pendingVolume = 0
@@ -18,13 +19,21 @@ struct TVView: View {
             .onDisappear { Task { await link.send(Command(action: .tvClose)) } }
     }
 
+    private static var firstPage: Int {
+        #if DEBUG
+        return Demo.tvPage
+        #else
+        return 0
+        #endif
+    }
+
     @ViewBuilder private var content: some View {
         if let info {
-            TabView {
-                main(info)
-                TVNavigation(info: info, press: press)
-                TVDigits(info: info, press: press)
-                more(info)
+            TabView(selection: $page) {
+                main(info).tag(0)
+                TVNavigation(info: info, press: press).tag(1)
+                TVDigits(info: info, press: press).tag(2)
+                more(info).tag(3)
             }
             .tabViewStyle(.page)
         } else if failed {

@@ -46,10 +46,13 @@ enum Demo {
         return ScreenBitmap(bytes: bytes, orientation: 0)?.image
     }
 
+    /// Strona pilota TV na zegarku: tv, tv1, tv2, tv3.
+    static var tvPage: Int { Int(name?.dropFirst(2) ?? "") ?? 0 }
+
     static var page: AnyView? {
         switch name {
         case "pilot": return AnyView(NavigationStack { RemoteView() })
-        case "tv": return AnyView(NavigationStack { TVView() })
+        case "tv", "tv1", "tv2", "tv3": return AnyView(NavigationStack { TVView() })
         case "pliki": return AnyView(NavigationStack { FilesView(title: "Ulubione", path: nil) })
         case "ir": return AnyView(NavigationStack { KeyView(entry: Entry(name: "Telewizor", path: "/ext/infrared/Telewizor.ir")) })
         case "subghz": return AnyView(NavigationStack { KeyView(entry: Entry(name: "Brama", path: "/ext/subghz/Brama.sub")) })

@@ -51,13 +51,18 @@ jobs:
               -derivedDataPath "$RUNNER_TEMP/dds" CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error|BUILD"
             xcrun simctl bootstatus "$ID" -b > /dev/null
             xcrun simctl install "$ID" "$RUNNER_TEMP/dds/Build/Products/$5/$1.app"
-            for page in start tv pilot pliki ir subghz; do
+            for page in start tv tv1 tv2 tv3 pilot ir; do
               xcrun simctl launch --terminate-running-process "$ID" "$4" -demo $page; sleep 8
               xcrun simctl io "$ID" screenshot "$RUNNER_TEMP/shots/$2-$page.png"
             done
           }
           shoot "FlipWatch Watch App" watch "Apple Watch Ultra" com.juliankaluga.flipwatch.watchkitapp Debug-watchsimulator
           shoot FlipWatch iphone "iPhone 1[5-7]" com.juliankaluga.flipwatch Debug-iphonesimulator
+          # Podgląd także w dzienniku, bo stamtąd da się go odczytać bez pobierania artefaktu.
+          for f in "$RUNNER_TEMP"/shots/*.png; do
+            sips -Z 640 -s format jpeg -s formatOptions 60 "$f" --out "$RUNNER_TEMP/s.jpg" > /dev/null
+            echo "SHOT $(basename "$f" .png) $(base64 -i "$RUNNER_TEMP/s.jpg" | tr -d '\n')"
+          done
       - uses: actions/upload-artifact@v4
         if: github.ref != 'refs/heads/main'
         with:
