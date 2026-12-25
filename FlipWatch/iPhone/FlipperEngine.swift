@@ -41,6 +41,9 @@ final class FlipperEngine: NSObject, ObservableObject {
     private var appRunning = false
     private var playingKind: KeyKind?
     private var autoStop: Task<Void, Never>?
+    private var tvRunning = false
+    private var tvLast: Task<Void, Never>?
+    private var tvClosing: Task<Void, Never>?
     private var backgroundTask = UIBackgroundTaskIdentifier.invalid
 
     init(defaults: UserDefaults = .standard) {
@@ -53,7 +56,10 @@ final class FlipperEngine: NSObject, ObservableObject {
         rpc.onAppState = { [weak self] running in
             guard let self else { return }
             self.appRunning = running
-            if !running { self.clearPlaying() }
+            if !running {
+                self.tvRunning = false
+                self.clearPlaying()
+            }
         }
         central = CBCentralManager(delegate: self, queue: nil)
     }
@@ -111,6 +117,7 @@ final class FlipperEngine: NSObject, ObservableObject {
         rpc.reset()
         appRunning = false
         viewers = []
+        tvRunning = false
         clearPlaying()
         status.link = .off
     }
@@ -142,7 +149,7 @@ final class FlipperEngine: NSObject, ObservableObject {
     // MARK: Polecenia
 
     func run(_ command: Command, from viewer: Viewer) async -> Reply {
-        guard command.action == .key else { return await perform(command, viewer) }
+        guard command.action == .key || command.action == .tv else { return await perform(command, viewer) }
         // Przyciski muszą trafić do Flippera w kolejności naciśnięć.
         let previous = lastKey
         let task = Task { () -> Reply in
@@ -169,6 +176,9 @@ final class FlipperEngine: NSObject, ObservableObject {
             case .streamOff: try await stream(false, for: viewer)
             case .alert: try await alert()
             case .unlock: try await unlock()
+            case .tvOpen: reply.tv = try await tvOpen()
+            case .tv: reply.tv = try await tv(command.text)
+            case .tvClose: tvClose()
             }
         } catch {
             reply.error = (error as? FlipperError)?.text ?? error.localizedDescription
@@ -275,6 +285,7 @@ final class FlipperEngine: NSObject, ObservableObject {
         try requireReady()
         guard let kind = KeyKind(path: path) else { throw FlipperError.status(8) }
         if playingKind != nil { await stop() }
+        await quitTV()
         beginBackground()
         playingKind = kind
         status.playing = path
@@ -339,6 +350,104 @@ final class FlipperEngine: NSObject, ObservableObject {
     func unlock() async throws {
         try requireReady()
         try await rpc.unlock()
+    }
+
+    // MARK: Telewizor (aplikacja TV Pilot na Flipperze)
+
+    private static let tvApp = "/ext/apps/Infrared/tv_pilot.fap"
+    private static let tvSettings = "/ext/apps_data/tv_pilot/ustawienia.txt"
+    private static let tvRemote = "/ext/infrared/TV_Pilot.ir"
+
+    func tvOpen() async throws -> TVInfo {
+        try await inTurn {
+            try await self.startTV()
+            return try await self.readTV()
+        }
+    }
+
+    /// Wysyła polecenie. Po zmianie marki zwraca nowy opis pilota.
+    func tv(_ text: String) async throws -> TVInfo? {
+        try await inTurn {
+            try await self.startTV()
+            do {
+                try await self.pressTV(text)
+            } catch FlipperError.status(21) {
+                // Ktoś zamknął TV Pilot na Flipperze. Otwieramy go jeszcze raz.
+                self.tvRunning = false
+                try await self.startTV()
+                try await self.pressTV(text)
+            }
+            if text.hasPrefix("czas:"), let minutes = Double(text.dropFirst(5)) {
+                self.status.tvOffAt = minutes > 0 ? Date().addingTimeInterval(minutes * 60) : nil
+            }
+            return text.hasPrefix("marka:") ? try await self.readTV() : nil
+        }
+    }
+
+    /// Zamyka TV Pilot chwilę po wyjściu z ekranu, żeby szybki powrót nie czekał na start.
+    func tvClose() {
+        tvClosing?.cancel()
+        tvClosing = Task { [weak self] in
+            try? await Task.sleep(nanoseconds: 15_000_000_000)
+            guard !Task.isCancelled, let self else { return }
+            // Wyłącznik czasowy odlicza na Flipperze, więc aplikacja musi zostać otwarta.
+            if let end = self.status.tvOffAt, end > Date() { return }
+            await self.quitTV()
+        }
+    }
+
+    /// Polecenia idą po kolei, w kolejności naciśnięć.
+    private func inTurn<T>(_ work: @escaping @MainActor () async throws -> T) async throws -> T {
+        tvClosing?.cancel()
+        let previous = tvLast
+        let task = Task { @MainActor () async throws -> T in
+            await previous?.value
+            return try await work()
+        }
+        tvLast = Task { _ = try? await task.value }
+        return try await task.value
+    }
+
+    private func startTV() async throws {
+        try requireReady()
+        if tvRunning && appRunning { return }
+        if playingKind != nil { await stop() }
+        do {
+            try await rpc.appStart(Self.tvApp)
+        } catch FlipperError.status(let code) where code == 15 || code == 16 {
+            throw FlipperError.explained("Nie mogę uruchomić TV Pilot. Sprawdź, czy plik tv_pilot.fap leży na karcie Flippera w apps/Infrared.")
+        }
+        for _ in 0..<50 where !appRunning { try await pause(0.1) }
+        guard appRunning else { throw FlipperError.timeout }
+        tvRunning = true
+    }
+
+    private func readTV() async throws -> TVInfo {
+        TVInfo(settings: try await rpc.read(Self.tvSettings), remote: try await rpc.read(Self.tvRemote))
+    }
+
+    private func pressTV(_ text: String) async throws {
+        do {
+            do {
+                try await rpc.appPressRelease(text)
+            } catch FlipperError.status(let code) where code == 2 || code == 3 {
+                // Starszy firmware nie zna tego polecenia.
+                try await rpc.appPress(text)
+                try await rpc.appRelease()
+            }
+        } catch FlipperError.status(22) {
+            throw FlipperError.explained("Flipper nie ma kodu tego przycisku. Naucz go w TV Pilot.")
+        }
+    }
+
+    private func quitTV() async {
+        tvClosing?.cancel()
+        guard tvRunning else { return }
+        tvRunning = false
+        status.tvOffAt = nil
+        guard status.link == .ready else { return }
+        try? await rpc.appExit()
+        for _ in 0..<20 where appRunning { try? await pause(0.1) }
     }
 
     // MARK: Praca w tle (żeby „Stop” zadziałał przy zablokowanym iPhonie)

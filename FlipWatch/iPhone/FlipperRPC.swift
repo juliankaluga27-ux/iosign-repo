@@ -26,6 +26,7 @@ enum FlipperError: Error, Equatable {
     case notConnected
     case timeout
     case status(Int)
+    case explained(String)
 
     var text: String {
         switch self {
@@ -37,6 +38,7 @@ enum FlipperError: Error, Equatable {
         case .status(7): return "Nie ma takiego pliku"
         case .status(21): return "Aplikacja na Flipperze nie działa"
         case .status(22): return "Flipper odrzucił polecenie. Ten sygnał może być zablokowany w Twoim regionie."
+        case .explained(let text): return text
         case .status(let code): return "Błąd Flippera nr \(code)"
         }
     }
@@ -254,6 +256,14 @@ final class FlipperRPC {
     }
 
     func appRelease() async throws { try await request(50) }
+
+    func appPress(_ text: String) async throws {
+        try await request(49, ProtoWriter.build { $0.string(1, text) })
+    }
+
+    func appPressRelease(_ text: String) async throws {
+        try await request(75, ProtoWriter.build { $0.string(1, text) })
+    }
 
     func appPressRelease(_ index: Int) async throws {
         try await request(75, ProtoWriter.build { $0.int(2, index) })

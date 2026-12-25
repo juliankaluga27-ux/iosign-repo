@@ -36,6 +36,9 @@ struct HomeView: View {
             List {
                 NavigationLink { DeviceView() } label: { StatusRow() }
                 if link.status.link == .ready {
+                    NavigationLink { TVView() } label: {
+                        Label("Telewizor", systemImage: "tv")
+                    }
                     NavigationLink { RemoteView() } label: {
                         Label("Pilot", systemImage: "gamecontroller")
                     }

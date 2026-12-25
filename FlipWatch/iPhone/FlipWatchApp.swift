@@ -65,6 +65,10 @@ struct RootView: View {
         TabView {
             DeviceView(engine: engine)
                 .tabItem { Label("Flipper", systemImage: "dot.radiowaves.left.and.right") }
+            NavigationStack {
+                if link.status.link == .ready { TVView() } else { NotConnectedView().navigationTitle("Telewizor") }
+            }
+            .tabItem { Label("Telewizor", systemImage: "tv") }
             NavigationStack { ArchiveView() }
                 .tabItem { Label("Archiwum", systemImage: "folder") }
             NavigationStack {

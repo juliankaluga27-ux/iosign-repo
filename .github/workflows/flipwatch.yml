@@ -23,7 +23,7 @@ jobs:
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           xcodebuild -project FlipWatch.xcodeproj -scheme FlipWatch -configuration Release \
             -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/dd" \
-            CODE_SIGNING_ALLOWED=NO build 2>&1 | tee "$RUNNER_TEMP/build.log" | grep -E "error|warning:|BUILD" 
+            CODE_SIGNING_ALLOWED=NO build 2>&1 | tee "$RUNNER_TEMP/build.log" | grep -E "error|warning:|BUILD"
           OUT="$GITHUB_WORKSPACE/out"; mkdir -p "$OUT/Payload"
           cp -R "$RUNNER_TEMP/dd/Build/Products/Release-iphoneos/FlipWatch.app" "$OUT/Payload/"
           cd "$OUT"
@@ -51,7 +51,7 @@ jobs:
               -derivedDataPath "$RUNNER_TEMP/dds" CODE_SIGNING_ALLOWED=NO build 2>&1 | grep -E "error|BUILD"
             xcrun simctl bootstatus "$ID" -b > /dev/null
             xcrun simctl install "$ID" "$RUNNER_TEMP/dds/Build/Products/$5/$1.app"
-            for page in start pilot pliki ir subghz; do
+            for page in start tv pilot pliki ir subghz; do
               xcrun simctl launch --terminate-running-process "$ID" "$4" -demo $page; sleep 8
               xcrun simctl io "$ID" screenshot "$RUNNER_TEMP/shots/$2-$page.png"
             done

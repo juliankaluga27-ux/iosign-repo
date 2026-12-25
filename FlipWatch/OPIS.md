@@ -1,1 +1,1 @@
-Pilot do Flippera Zero na iPhone’a i Apple Watch: podgląd ekranu, przyciski, zapisane klucze, ulubione i parowanie w aplikacji.
+Pilot do Flippera Zero na iPhone’a i Apple Watch: podgląd ekranu, przyciski, zapisane klucze, ulubione i parowanie w aplikacji. Nowość w 1.1: pilot do telewizora (wymaga aplikacji TV Pilot na Flipperze).

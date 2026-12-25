@@ -1,5 +1,14 @@
 # FlipWatch: instalacja
 
+## Bez Xcode
+
+GitHub buduje aplikację sam. Gotowe pliki są w [wydaniach](https://github.com/juliankaluga27-ux/iosign-repo/releases):
+
+- `FlipWatch-iPhone-…-unsigned.ipa`: sam iPhone. Podpisujesz i instalujesz w KSign, Feather, ESign, AltStore lub SideStore. Jest też w źródle `https://juliankaluga27-ux.github.io/iosign-repo/modern.json`.
+- `FlipWatch-z-zegarkiem-…-unsigned.ipa`: iPhone i Apple Watch. Aplikacje do podpisywania na iPhonie zwykle nie instalują części na zegarek, potrzebny jest do tego komputer.
+
+## Przez Xcode
+
 Potrzebujesz: iMaca z Xcode, iPhone’a (iOS 16+), Apple Watcha (watchOS 9+) i Flippera Zero.
 Xcode musi być na tyle nowy, żeby obsługiwał wersję systemu na Twoim iPhonie i zegarku.
 
@@ -23,6 +32,15 @@ Xcode musi być na tyle nowy, żeby obsługiwał wersję systemu na Twoim iPhoni
 4. Otwórz FlipWatch na zegarku.
 
 iPhone musi być w pobliżu Flippera, może leżeć w kieszeni. Nie wyrzucaj FlipWatch z listy ostatnich aplikacji.
+
+## Telewizor
+
+1. Wgraj na Flippera aplikację **TV Pilot** do `SD Card/apps/Infrared` i wybierz w niej swój telewizor.
+2. Skieruj górę Flippera na telewizor.
+3. Na zegarku otwórz **FlipWatch > Telewizor**. Na pierwszej stronie głośność zmienisz też koronką. Kolejne strony: strzałki, cyfry, reszta przycisków.
+4. Na iPhonie: zakładka **Telewizor**.
+
+TV Pilot uruchamia się na Flipperze sam. Nie może być wtedy otwarta żadna inna aplikacja. Wyłącznik czasowy odlicza na Flipperze, więc nie zamykaj na nim TV Pilot i nie wysyłaj w tym czasie innych kluczy.
 
 ## Gdy coś nie działa
 

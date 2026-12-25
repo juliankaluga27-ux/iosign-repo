@@ -29,9 +29,17 @@
 			"isa" = "PBXBuildFile";
 			"fileRef" = "023F874ADECDA88FED445D97";
 		};
+		EE2D0144E487D4FFD9E4D5D6 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "DF8096A4DC39E26D938D33FD";
+		};
 		31955354D35B8E0019B52A8E = {
 			"isa" = "PBXBuildFile";
 			"fileRef" = "5EF5ACEB10F840354C3166A7";
+		};
+		3890A186E60318078F47E669 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "1D9F8070971C9793CD43BB4F";
 		};
 		37201E5200527FDE6EDAB8B3 = {
 			"isa" = "PBXBuildFile";
@@ -74,6 +82,10 @@
 			"isa" = "PBXBuildFile";
 			"fileRef" = "023F874ADECDA88FED445D97";
 		};
+		63D803B41B53EEE7A451D51A = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "DF8096A4DC39E26D938D33FD";
+		};
 		FD4AD6FB530960503346F0CD = {
 			"isa" = "PBXBuildFile";
 			"fileRef" = "0E8B3EF597235E0D1532479C";
@@ -89,6 +101,10 @@
 		9659B4DA26E3D17F03483C78 = {
 			"isa" = "PBXBuildFile";
 			"fileRef" = "1B50105B14C2CEE7264CF922";
+		};
+		3AD60C7F083F98FA5EB08269 = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "FC8B28390823815F840FCBEC";
 		};
 		D815AFEA0AEBD6B9712A0890 = {
 			"isa" = "PBXBuildFile";
@@ -152,6 +168,12 @@
 			"path" = "RemoteView.swift";
 			"sourceTree" = "<group>";
 		};
+		DF8096A4DC39E26D938D33FD = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "TV.swift";
+			"sourceTree" = "<group>";
+		};
 		0E8B3EF597235E0D1532479C = {
 			"isa" = "PBXFileReference";
 			"lastKnownFileType" = "sourcecode.swift";
@@ -176,6 +198,12 @@
 			"path" = "LocalLink.swift";
 			"sourceTree" = "<group>";
 		};
+		FC8B28390823815F840FCBEC = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "TVView.swift";
+			"sourceTree" = "<group>";
+		};
 		CE15268C5FA52678926B80D4 = {
 			"isa" = "PBXFileReference";
 			"lastKnownFileType" = "sourcecode.swift";
@@ -192,6 +220,12 @@
 			"isa" = "PBXFileReference";
 			"lastKnownFileType" = "sourcecode.swift";
 			"path" = "PhoneLink.swift";
+			"sourceTree" = "<group>";
+		};
+		1D9F8070971C9793CD43BB4F = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "TVView.swift";
 			"sourceTree" = "<group>";
 		};
 		4C2CBB5C6E78702C7377DBFC = {
@@ -255,6 +289,7 @@
 				"5C701844A8AF14794484C8DD",
 				"99EEC09BDBE1F5B40537F65D",
 				"023F874ADECDA88FED445D97",
+				"DF8096A4DC39E26D938D33FD",
 			);
 			"path" = "Shared";
 			"sourceTree" = "<group>";
@@ -266,6 +301,7 @@
 				"988707529E922AC9742A1D0C",
 				"825307E254D97B49DC0CEE18",
 				"1B50105B14C2CEE7264CF922",
+				"FC8B28390823815F840FCBEC",
 				"CE15268C5FA52678926B80D4",
 				"03478FDA1518795AB234A12B",
 			);
@@ -276,6 +312,7 @@
 			"isa" = "PBXGroup";
 			"children" = (
 				"5EF5ACEB10F840354C3166A7",
+				"1D9F8070971C9793CD43BB4F",
 				"4C2CBB5C6E78702C7377DBFC",
 				"C7E37ABFDFC430D7D2F100B6",
 			);
@@ -388,7 +425,9 @@
 				"F23309CF355C97587C0CEF0C",
 				"6B55D4923E3F02F201F5FEA8",
 				"C2AEBFE3DE7CA9B469E52C29",
+				"EE2D0144E487D4FFD9E4D5D6",
 				"31955354D35B8E0019B52A8E",
+				"3890A186E60318078F47E669",
 				"37201E5200527FDE6EDAB8B3",
 			);
 			"runOnlyForDeploymentPostprocessing" = 0;
@@ -403,10 +442,12 @@
 				"F97A95B799DE4C1E05A2C848",
 				"FCF4CD6740068D9A6DA9C5F9",
 				"7BF59A00C65D1A5135EA527A",
+				"63D803B41B53EEE7A451D51A",
 				"FD4AD6FB530960503346F0CD",
 				"A383B159B52D73C3D56C21AB",
 				"250DD552A0B14FA8F31BB990",
 				"9659B4DA26E3D17F03483C78",
+				"3AD60C7F083F98FA5EB08269",
 				"D815AFEA0AEBD6B9712A0890",
 			);
 			"runOnlyForDeploymentPostprocessing" = 0;
@@ -424,8 +465,8 @@
 				"CLANG_ENABLE_MODULES" = "YES";
 				"CLANG_ENABLE_OBJC_ARC" = "YES";
 				"CODE_SIGN_STYLE" = "Automatic";
-				"CURRENT_PROJECT_VERSION" = "1";
-				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "2";
+				"MARKETING_VERSION" = "1.1";
 				"GENERATE_INFOPLIST_FILE" = "YES";
 				"SWIFT_VERSION" = "5.0";
 				"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
@@ -451,8 +492,8 @@
 				"CLANG_ENABLE_MODULES" = "YES";
 				"CLANG_ENABLE_OBJC_ARC" = "YES";
 				"CODE_SIGN_STYLE" = "Automatic";
-				"CURRENT_PROJECT_VERSION" = "1";
-				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "2";
+				"MARKETING_VERSION" = "1.1";
 				"GENERATE_INFOPLIST_FILE" = "YES";
 				"SWIFT_VERSION" = "5.0";
 				"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";

@@ -20,6 +20,12 @@ enum Demo {
                              Entry(name: "Brama", path: "/ext/subghz/Brama.sub"),
                              Entry(name: "Telewizor", path: "/ext/infrared/Telewizor.ir"),
                              Entry(name: "Karta", path: "/ext/nfc/Karta.nfc")]
+        case .tvOpen:
+            var tv = TVInfo()
+            tv.brand = "lg"
+            tv.keys = TVKey.allCases.filter { $0 != .youTube }.map(\.rawValue) + (0...9).map(String.init)
+            tv.macros = [1]
+            reply.tv = tv
         case .signals: reply.names = ["Power", "Vol_up", "Vol_dn", "Mute"]
         default: break
         }
@@ -43,6 +49,7 @@ enum Demo {
     static var page: AnyView? {
         switch name {
         case "pilot": return AnyView(NavigationStack { RemoteView() })
+        case "tv": return AnyView(NavigationStack { TVView() })
         case "pliki": return AnyView(NavigationStack { FilesView(title: "Ulubione", path: nil) })
         case "ir": return AnyView(NavigationStack { KeyView(entry: Entry(name: "Telewizor", path: "/ext/infrared/Telewizor.ir")) })
         case "subghz": return AnyView(NavigationStack { KeyView(entry: Entry(name: "Brama", path: "/ext/subghz/Brama.sub")) })

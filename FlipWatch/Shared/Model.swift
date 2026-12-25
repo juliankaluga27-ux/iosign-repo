@@ -78,6 +78,8 @@ struct FlipperStatus: Codable, Equatable {
     /// Ścieżka klucza, który Flipper właśnie nadaje lub emuluje.
     var playing: String?
     var problem: String?
+    /// Kiedy TV Pilot wyłączy telewizor.
+    var tvOffAt: Date?
 }
 
 struct Entry: Codable, Hashable, Identifiable {
@@ -95,12 +97,15 @@ struct Command: Codable {
         case sendOnce, hold, stop
         case key, streamOn, streamOff
         case alert, unlock
+        case tvOpen, tv, tvClose
     }
 
     var action: Action
     var path = ""
     var index = 0
     var long = false
+    /// Polecenie dla TV Pilot, np. „Vol_up” albo „marka:lg”.
+    var text = ""
 }
 
 struct Reply: Codable {
@@ -108,6 +113,7 @@ struct Reply: Codable {
     var entries: [Entry] = []
     var names: [String] = []
     var status: FlipperStatus?
+    var tv: TVInfo?
 }
 
 enum Wire {
