@@ -1,0 +1,256 @@
+{
+  "name": "Projekty – legacy (lista ręczna)",
+  "identifier": "io.github.juliankaluga27-ux.ipa.legacy.lista",
+  "subtitle": "Aplikacje juliankaluga27-ux",
+  "description": "Aplikacje z GitHub Releases, wersja legacy.",
+  "iconURL": "https://juliankaluga27-ux.github.io/iosign-repo/assets/orbita.png",
+  "website": "https://juliankaluga27-ux.github.io/iosign-repo/",
+  "tintColor": "1454a7",
+  "sourceURL": "https://raw.githubusercontent.com/juliankaluga27-ux/iosign-repo/lista/legacy.json",
+  "apps": [
+    {
+      "name": "Orbita Arcade",
+      "bundleIdentifier": "pl.orbita.arcade",
+      "developerName": "juliankaluga27-ux",
+      "subtitle": "44 gry arcade, logiczne i planszowe",
+      "localizedDescription": "44 gry arcade, logiczne i planszowe na iPhone’a i iPada, po polsku i offline. Szachy, warcaby i kółko i krzyżyk z pokojami online przez InkDeck.",
+      "iconURL": "https://juliankaluga27-ux.github.io/iosign-repo/assets/orbita.png",
+      "tintColor": "1454a7",
+      "category": "games",
+      "versions": [
+        {
+          "version": "4.4",
+          "date": "2026-12-30T17:35:55Z",
+          "size": 1582480,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v4.4-beta/Orbita-4.4-Legacy-ARMv7.ipa",
+          "localizedDescription": "Nowości: MultiplicatingKid: klasy (tabela, uczniowie, dołączanie kodem i zakładanie własnej) oraz rekordy zgodne z działającym serwerem.\n\nLegacy-ARMv7.deb: iOS 9-10, jailbreak rootful (iPad mini 1).\nModern-rootful.deb: iOS 11+, jailbreak rootful (unc0ver, checkra1n, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+, jailbreak rootless (Dopamine, palera1n).\nTrollStore.tipa: TrollStore 2.\nModern-ARM64-unsigned.ipa: iOS 11+, Feather, KSign, ESign, AltStore, SideStore.\n\nCydia: https://juliankaluga27-ux.github.io/cydia-repo/rootful/\nSileo, Zebra (rootless): https://juliankaluga27-ux.github.io/cydia-repo/rootless/\nFeather, KSign, AltStore: https://juliankaluga27-ux.github.io/iosign-repo/modern.json\n\nPackage and browser tests only. Not tested on physical devices.",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "4.1",
+          "date": "2026-12-29T19:43:14Z",
+          "size": 1542992,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v4.1-beta/Orbita-4.1-Legacy-ARMv7.ipa",
+          "localizedDescription": "Nowości: Stockfish 19 w szachach na urządzeniach z iOS 16.4 i nowszym (Trudny, Mistrz i własne Elo do 3150), na starszych silnik Orbity. Sudoku: losowe plansze bez końca na czterech poziomach.\n\nLegacy-ARMv7.deb: iOS 9-10, jailbreak rootful (iPad mini 1).\nModern-rootful.deb: iOS 11+, jailbreak rootful (unc0ver, checkra1n, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+, jailbreak rootless (Dopamine, palera1n).\nTrollStore.tipa: TrollStore 2.\nModern-ARM64-unsigned.ipa: iOS 11+, Feather, KSign, ESign, AltStore, SideStore.\n\nCydia: https://juliankaluga27-ux.github.io/cydia-repo/rootful/\nSileo, Zebra (rootless): https://juliankaluga27-ux.github.io/cydia-repo/rootless/\nFeather, KSign, AltStore: https://juliankaluga27-ux.github.io/iosign-repo/modern.json\n\nPackage and browser tests only. Not tested on physical devices.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "4.0",
+          "date": "2026-12-29T18:26:33Z",
+          "size": 1538815,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v4.0-beta/Orbita-4.0-Legacy-ARMv7.ipa",
+          "localizedDescription": "Nowości: 12 nowych gier i poziom Mistrz w grach z botem oraz w Unblock (10 najtrudniejszych plansz). Bitwa morska, Czarne i białe oraz Cymbergaj także dla dwóch osób.\n\nLegacy-ARMv7.deb: iOS 9-10, jailbreak rootful (iPad mini 1).\nModern-rootful.deb: iOS 11+, jailbreak rootful (unc0ver, checkra1n, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+, jailbreak rootless (Dopamine, palera1n).\nTrollStore.tipa: TrollStore 2.\nModern-ARM64-unsigned.ipa: iOS 11+, Feather, KSign, ESign, AltStore, SideStore.\n\nCydia: https://juliankaluga27-ux.github.io/cydia-repo/rootful/\nSileo, Zebra (rootless): https://juliankaluga27-ux.github.io/cydia-repo/rootless/\nFeather, KSign, AltStore: https://juliankaluga27-ux.github.io/iosign-repo/modern.json\n\nPackage and browser tests only. Not tested on physical devices.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.9",
+          "date": "2026-12-26T17:11:08Z",
+          "size": 1506472,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v3.9-beta/Orbita-3.9-Legacy-ARMv7.ipa",
+          "localizedDescription": "Nowości: nowy Pong z bonusami, mądrzejszym botem i poziomem Bardzo trudny. Tryb 2 osoby w Pongu, Piłce na kartce i Chińczyku. Mądrzejsze boty w grach planszowych, wyścigach i grach z wężami.\n\nLegacy-ARMv7.deb: iOS 9-10, jailbreak rootful (iPad mini 1).\nModern-rootful.deb: iOS 11+, jailbreak rootful (unc0ver, checkra1n, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+, jailbreak rootless (Dopamine, palera1n).\nTrollStore.tipa: TrollStore 2.\nModern-ARM64-unsigned.ipa: iOS 11+, Feather, KSign, ESign, AltStore, SideStore.\n\nCydia: https://juliankaluga27-ux.github.io/cydia-repo/rootful/\nSileo, Zebra (rootless): https://juliankaluga27-ux.github.io/cydia-repo/rootless/\nFeather, KSign, AltStore: https://juliankaluga27-ux.github.io/iosign-repo/modern.json\n\nPackage and browser tests only. Not tested on physical devices.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.8",
+          "date": "2026-12-26T16:40:34Z",
+          "size": 1500617,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v3.8-beta/Orbita-3.8-Legacy-ARMv7.ipa",
+          "localizedDescription": "Nowości: naprawiony przycisk II, który w poziomie nie otwierał pauzy i nie pozwalał wyjść z gry. Własne Elo bota w szachach i warcabach (400–2200). Prostszy etap 6 w Zdradliwych komnatach.\n\nLegacy-ARMv7.deb: iOS 9-10, jailbreak rootful (iPad mini 1).\nModern-rootful.deb: iOS 11+, jailbreak rootful (unc0ver, checkra1n, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+, jailbreak rootless (Dopamine, palera1n).\nTrollStore.tipa: TrollStore 2.\nModern-ARM64-unsigned.ipa: iOS 11+, Feather, KSign, ESign, AltStore, SideStore.\n\nCydia: https://juliankaluga27-ux.github.io/cydia-repo/rootful/\nSileo, Zebra (rootless): https://juliankaluga27-ux.github.io/cydia-repo/rootless/\nFeather, KSign, AltStore: https://juliankaluga27-ux.github.io/iosign-repo/modern.json\n\nPackage and browser tests only. Not tested on physical devices.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.7",
+          "date": "2026-12-25T17:28:28Z",
+          "size": 1499433,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v3.7-beta/Orbita-3.7-Legacy-ARMv7.ipa",
+          "localizedDescription": "Nowości: prawdziwy silnik szachowy i warcabowy liczący w tle, z automatycznym limitem na słabszych urządzeniach. Warcaby domyślnie na zasadach polskich z latającą damą, do wyboru także plansza 10×10.\n\nLegacy-ARMv7.deb: iOS 9-10, jailbreak rootful (iPad mini 1).\nModern-rootful.deb: iOS 11+, jailbreak rootful (unc0ver, checkra1n, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+, jailbreak rootless (Dopamine, palera1n).\nTrollStore.tipa: TrollStore 2.\nModern-ARM64-unsigned.ipa: iOS 11+, Feather, KSign, ESign, AltStore, SideStore.\n\nCydia: https://juliankaluga27-ux.github.io/cydia-repo/rootful/\nSileo, Zebra (rootless): https://juliankaluga27-ux.github.io/cydia-repo/rootless/\nFeather, KSign, AltStore: https://juliankaluga27-ux.github.io/iosign-repo/modern.json\n\nPackage and browser tests only. Not tested on physical devices.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.6",
+          "date": "2026-12-23T16:21:56Z",
+          "size": 1490430,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v3.6-beta/Orbita-3.6-Legacy-ARMv7.ipa",
+          "localizedDescription": "Nowości: 13 nowych gier ma tylko poziom normalny. Więcej etapów w Zdradliwych komnatach, Szalonym łaziku i Podchwytliwych pytaniach. Bonusy, przeszkody i nowe światy w pozostałych.\n\nLegacy-ARMv7.deb: iOS 9-10, jailbreak rootful (iPad mini 1).\nModern-rootful.deb: iOS 11+, jailbreak rootful (unc0ver, checkra1n, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+, jailbreak rootless (Dopamine, palera1n).\nTrollStore.tipa: TrollStore 2.\nModern-ARM64-unsigned.ipa: iOS 11+, Feather, KSign, ESign, AltStore, SideStore.\n\nCydia: https://juliankaluga27-ux.github.io/cydia-repo/rootful/\nSileo, Zebra (rootless): https://juliankaluga27-ux.github.io/cydia-repo/rootless/\nFeather, KSign, AltStore: https://juliankaluga27-ux.github.io/iosign-repo/modern.json\n\nPackage and browser tests only. Not tested on physical devices.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.5",
+          "date": "2026-12-23T16:08:25Z",
+          "size": 1484217,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v3.5-beta/Orbita-3.5-Legacy-ARMv7.ipa",
+          "localizedDescription": "Nowości: pasek szukania, 13 nowych gier, tryb 2 osoby w warcabach, kółku i krzyżyku oraz Czterech w rzędzie, wygodniejsze Online z kodem pokoju, dźwięki i zakładka Ostatnie.\n\nLegacy-ARMv7.deb: iOS 9-10, jailbreak rootful (iPad mini 1).\nModern-rootful.deb: iOS 11+, jailbreak rootful (unc0ver, checkra1n, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+, jailbreak rootless (Dopamine, palera1n).\nTrollStore.tipa: TrollStore 2.\nModern-ARM64-unsigned.ipa: iOS 11+, Feather, KSign, ESign, AltStore, SideStore.\n\nCydia: https://juliankaluga27-ux.github.io/cydia-repo/rootful/\nSileo, Zebra (rootless): https://juliankaluga27-ux.github.io/cydia-repo/rootless/\nFeather, KSign, AltStore: https://juliankaluga27-ux.github.io/iosign-repo/modern.json\n\nPackage and browser tests only. Not tested on physical devices.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.4",
+          "date": "2026-12-23T15:29:25Z",
+          "size": 1448931,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v3.4-beta/Orbita-3.4-Legacy-ARMv7.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10, jailbreak rootful (iPad mini 1).\nModern-rootful.deb: iOS 11+, jailbreak rootful (unc0ver, checkra1n, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+, jailbreak rootless (Dopamine, palera1n).\nTrollStore.tipa: TrollStore 2.\nModern-ARM64-unsigned.ipa: iOS 11+, Feather, KSign, ESign, AltStore, SideStore.\n\nCydia: https://juliankaluga27-ux.github.io/cydia-repo/rootful/\nSileo, Zebra (rootless): https://juliankaluga27-ux.github.io/cydia-repo/rootless/\nFeather, KSign, AltStore: https://juliankaluga27-ux.github.io/iosign-repo/modern.json\n\nPackage and browser tests only. Not tested on physical devices.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.3.1",
+          "date": "2026-12-14T17:26:38Z",
+          "size": 1444350,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v3.3.1-beta/Orbita-3.3.1-Legacy-ARMv7.ipa",
+          "localizedDescription": "ARMv7 rootful DEB for compatible legacy iPads and unsigned ARM64 IPA for iOS/iPadOS 15+. Package and browser smoke tests only. No signing credentials included.",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.3",
+          "date": "2026-12-14T16:46:31Z",
+          "size": 1444128,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v3.3-beta/Orbita-3.3-Legacy-ARMv7.ipa",
+          "localizedDescription": "ARMv7 rootful DEB for compatible legacy iPads and unsigned ARM64 IPA for iOS/iPadOS 15+. Package and browser smoke tests only. No signing credentials included.",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.2",
+          "date": "2026-12-14T14:36:20Z",
+          "size": 1442231,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v3.2-beta/Orbita-3.2-Legacy-ARMv7.ipa",
+          "localizedDescription": "ARMv7 rootful DEB for compatible legacy iPads and unsigned ARM64 IPA for iOS/iPadOS 15+. Package and browser smoke tests only. No signing credentials included.",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        }
+      ],
+      "appPermissions": {},
+      "version": "4.4",
+      "versionDate": "2026-12-30T17:35:55Z",
+      "versionDescription": "Nowości: MultiplicatingKid: klasy (tabela, uczniowie, dołączanie kodem i zakładanie własnej) oraz rekordy zgodne z działającym serwerem.\n\nLegacy-ARMv7.deb: iOS 9-10, jailbreak rootful (iPad mini 1).\nModern-rootful.deb: iOS 11+, jailbreak rootful (unc0ver, checkra1n, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+, jailbreak rootless (Dopamine, palera1n).\nTrollStore.tipa: TrollStore 2.\nModern-ARM64-unsigned.ipa: iOS 11+, Feather, KSign, ESign, AltStore, SideStore.\n\nCydia: https://juliankaluga27-ux.github.io/cydia-repo/rootful/\nSileo, Zebra (rootless): https://juliankaluga27-ux.github.io/cydia-repo/rootless/\nFeather, KSign, AltStore: https://juliankaluga27-ux.github.io/iosign-repo/modern.json\n\nPackage and browser tests only. Not tested on physical devices.",
+      "downloadURL": "https://github.com/juliankaluga27-ux/Orbita-Arcade/releases/download/v4.4-beta/Orbita-4.4-Legacy-ARMv7.ipa",
+      "size": 1582480
+    },
+    {
+      "name": "Skok",
+      "bundleIdentifier": "pl.skok.nauka.legacy",
+      "developerName": "juliankaluga27-ux",
+      "subtitle": "Angielski, pianino i matematyka offline",
+      "localizedDescription": "Angielski z dyktandami czytanymi przez dwóch lektorów: 150 lekcji na poziomach Pre A1, A1, A2 i B1. Nauka gry na pianinie z 16 piosenkami i trybem W rytmie oraz matematyka (beta, 100 lekcji). Nagrody za naukę w Strażniku. Działa offline, postęp zapisuje się w pliku i zostaje po aktualizacji. Własne kursy z CSV albo z AI (eksperyment).",
+      "iconURL": "https://juliankaluga27-ux.github.io/iosign-repo/assets/skok.png",
+      "tintColor": "1454a7",
+      "category": "education",
+      "versions": [
+        {
+          "version": "3.7.2",
+          "date": "2026-12-20T06:21:14Z",
+          "size": 4361856,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.7.2-beta/Skok-3.7.2-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.7.1",
+          "date": "2026-12-20T05:58:41Z",
+          "size": 4359138,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.7.1-beta/Skok-3.7.1-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.7",
+          "date": "2026-12-19T19:38:54Z",
+          "size": 4358472,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.7-beta/Skok-3.7-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.6.1",
+          "date": "2026-12-19T17:44:09Z",
+          "size": 2977754,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.6.1-beta/Skok-3.6.1-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.6",
+          "date": "2026-12-18T17:05:25Z",
+          "size": 2977753,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.6-beta/Skok-3.6-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.5",
+          "date": "2026-12-18T06:35:25Z",
+          "size": 2158458,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.5-beta/Skok-3.5-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.4",
+          "date": "2026-12-17T19:38:59Z",
+          "size": 2154297,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.4-beta/Skok-3.4-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.3",
+          "date": "2026-12-17T15:49:41Z",
+          "size": 1715068,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.3-beta/Skok-3.3-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.2",
+          "date": "2026-12-17T14:43:26Z",
+          "size": 1569918,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.2-beta/Skok-3.2-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.1",
+          "date": "2026-12-17T06:20:12Z",
+          "size": 1436229,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.1-beta/Skok-3.1-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        },
+        {
+          "version": "3.0",
+          "date": "2026-12-14T14:31:00Z",
+          "size": 1435657,
+          "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.0-beta/Skok-3.0-Legacy-ARMv7-unsigned.ipa",
+          "localizedDescription": "Odzyskane wydanie Skok 3.0. Testy przeglądarkowe nauki języków, audio, muzyki i importu CSV przeszły. Obie aplikacje IPA wymagają podpisania przed instalacją. Paczka Legacy: ARMv7, iOS 9+. Paczka Modern: ARM64, iOS 15+.",
+          "minOSVersion": "9.0",
+          "maxOSVersion": "10.3.4"
+        }
+      ],
+      "appPermissions": {},
+      "version": "3.7.2",
+      "versionDate": "2026-12-20T06:21:14Z",
+      "versionDescription": "Legacy-ARMv7.deb: iOS 9-10 rootful (Phoenix, h3lix, Pangu, doubleH3lix, Meridian).\nModern-rootful.deb: iOS 11+ rootful (unc0ver, checkra1n, Odyssey, Taurine, palera1n -f).\nModern-rootless.deb: iOS 15+ rootless /var/jb (Dopamine, palera1n).\nModern-roothide.deb: iOS 15+ roothide (Dopamine RootHide, Bootstrap).\nTrollStore.tipa: TrollStore 2. Modern-ARM64-unsigned.ipa: KSign, ESign, Feather, AltStore, SideStore.\nRepo and app source: https://juliankaluga27-ux.github.io/Skok/\nPhysical device testing remains pending.\n",
+      "downloadURL": "https://github.com/juliankaluga27-ux/Skok/releases/download/v3.7.2-beta/Skok-3.7.2-Legacy-ARMv7-unsigned.ipa",
+      "size": 4361856
+    }
+  ],
+  "news": []
+}
