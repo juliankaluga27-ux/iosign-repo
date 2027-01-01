@@ -29,6 +29,12 @@ def minimum_for(variant,version):
     older=variant.get('minimum_before')
     return older['minimum'] if older and number(version)<number(older['version']) else variant['minimum']
 
+def changes_of(text):
+    # Z opisu wydania zostaje to, co zmienilo sie w aplikacji, bez listy plikow i adresow
+    parts=[part.strip() for part in re.split(r'\n\s*\n',text or '') if part.strip()]
+    wanted=[part for part in parts if part.startswith(('Nowości','Co się zmieniło','Zmiany'))]
+    return '\n\n'.join(wanted or parts[:1])
+
 def build(config,out,owner,fixture=None):
     if not re.fullmatch(r'[A-Za-z0-9-]+',owner):
         raise ValueError('Invalid account')
@@ -70,8 +76,8 @@ def build(config,out,owner,fixture=None):
             if versions:
                 newest=versions[0]
                 listing={'name':app['name'],'bundleIdentifier':variant['bundle'],
-                         'developerName':owner,'subtitle':app.get('subtitle',app['name']),
-                         'localizedDescription':app['description'],
+                         'developerName':owner,'subtitle':variant.get('subtitle',app.get('subtitle',app['name'])),
+                         'localizedDescription':variant.get('description',app['description']),
                          'iconURL':base+'assets/'+app['icon'],'tintColor':'1454a7',
                          'category':app.get('category','other'),'versions':versions,
                          'appPermissions':{},
@@ -80,16 +86,23 @@ def build(config,out,owner,fixture=None):
                          'versionDescription':newest['localizedDescription'],
                          'downloadURL':newest['downloadURL'],'size':newest['size']}
                 sources[v]['apps'].append(listing)
+                caption=changes_of(newest['localizedDescription'])
+                sources[v]['news'].append({'title':app['name']+' '+newest['version'],
+                         'identifier':f"{variant['bundle']}-{newest['version']}",'caption':caption[:400],'date':newest['date'],
+                         'tintColor':'1454a7','imageURL':base+'assets/'+app['icon'],'notify':False,
+                         'url':f'https://github.com/{owner}/{repo}/releases','appID':variant['bundle']})
             escape=html.escape
             minimum=variant['minimum']
             link='Brak paczki w GitHub Releases'
             if versions:
                 link=' · '.join(f'<a href="{escape(x["downloadURL"],quote=True)}">{escape(x["version"])} IPA</a>' for x in versions[:8])
-            rows.append(f'<section><h2>{escape(app["name"])} · {v}</h2><p>{escape(app["description"])} iOS {minimum}+</p><p>{link}</p><a href="https://github.com/{owner}/{escape(repo,quote=True)}/releases">Historia wydań</a></section>')
+            history=''.join(f'<details{" open" if n==0 else ""}><summary>Co się zmieniło w {escape(x["version"])}</summary><p class="text">{escape(changes_of(x["localizedDescription"]))}</p></details>' for n,x in enumerate(versions[:5]))
+            rows.append(f'<section><h2>{escape(app["name"])} · {v}</h2><p class="text">{escape(variant.get("description",app["description"]))}</p><p>iOS {minimum}+</p><p>{link}</p>{history}<a href="https://github.com/{owner}/{escape(repo,quote=True)}/releases">Historia wydań</a></section>')
     out.mkdir(parents=True,exist_ok=True)
     for variant,source in sources.items():
+        source['news'].sort(key=lambda item:item['date'],reverse=True)
         (out/(variant+'.json')).write_text(json.dumps(source,ensure_ascii=False,indent=2)+'\n')
-    (out/'index.html').write_text('''<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Katalog IPA</title><style>body{font:1rem system-ui;max-width:48rem;margin:3rem auto;padding:0 1rem;color:#17233a;background:#f7f9fd}section{padding:1rem 1.4rem;margin-bottom:1rem;background:#fff;border:1px solid #dfe6f3;border-radius:12px}a{color:#1454a7}</style><h1>Katalog IPA</h1><p>Źródła w udokumentowanym formacie AltStore Classic: <a href="modern.json">Modern</a> · <a href="legacy.json">Legacy</a>. Zgodność z aplikacją iOSign oczekuje na potwierdzenie. Pakiety IPA mogą wymagać podpisania.</p>'''+''.join(rows)+'</html>')
+    (out/'index.html').write_text('''<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Katalog IPA</title><style>body{font:1rem system-ui;max-width:48rem;margin:3rem auto;padding:0 1rem;color:#17233a;background:#f7f9fd}section{padding:1rem 1.4rem;margin-bottom:1rem;background:#fff;border:1px solid #dfe6f3;border-radius:12px}a{color:#1454a7}.text{white-space:pre-line}summary{cursor:pointer;font-weight:600;margin:.5rem 0}</style><h1>Katalog IPA</h1><p>Źródła w udokumentowanym formacie AltStore Classic: <a href="modern.json">Modern</a> · <a href="legacy.json">Legacy</a>. Zgodność z aplikacją iOSign oczekuje na potwierdzenie. Pakiety IPA mogą wymagać podpisania.</p>'''+''.join(rows)+'</html>')
     shutil.copytree(Path(__file__).parent/'assets',out/'assets',dirs_exist_ok=True)
     (out/'.nojekyll').touch()
 
